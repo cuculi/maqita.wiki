@@ -1,8 +1,7 @@
 Welcome to the maqita wiki!
 
-**# ¿Cómo evitar la ingeniería inversa de un archivo APK?**
-### Preguntado el 13 de Diciembre, 2012
-
+### ****¿Cómo evitar la ingeniería inversa de un archivo APK?**
+# Preguntado el 13 de Diciembre, 2012
 
 
 Estoy desarrollando un pago de procesamiento de app para Android, y quiero evitar que un hacker acceder a los recursos, activos o el código fuente del APK de archivo.
